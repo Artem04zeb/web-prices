@@ -11,6 +11,7 @@ PRICE_PATTERN = re.compile(
     r"(?P<price>(?:\d{1,3}(?:[\s\u00a0]\d{3})+|\d+)(?:[,.]\d{1,2})?)\s*(?:₽|руб\.?|р\.)",
     flags=re.IGNORECASE,
 )
+NUMERIC_PRICE_PATTERN = re.compile(r"(?:\d{1,3}(?:[\s\u00a0]\d{3})+|\d+)(?:[,.]\d{1,2})?")
 
 
 @dataclass(frozen=True)
@@ -104,8 +105,7 @@ def _extract_json_ld_price(soup: BeautifulSoup) -> str:
         if isinstance(offers, list):
             offers = offers[0] if offers else None
         if isinstance(offers, dict) and offers.get("price"):
-            currency = offers.get("priceCurrency") or ""
-            return _clean_price(f"{offers['price']} {currency}")
+            return _clean_price(str(offers["price"]))
     return ""
 
 
@@ -142,4 +142,6 @@ def _clean_text(value: str) -> str:
 
 
 def _clean_price(value: str) -> str:
-    return _clean_text(str(value).replace("\u00a0", " "))
+    normalized = _clean_text(str(value).replace("\u00a0", " "))
+    match = NUMERIC_PRICE_PATTERN.search(normalized)
+    return match.group(0) if match else normalized

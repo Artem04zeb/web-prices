@@ -4,6 +4,7 @@ from dataclasses import dataclass
 @dataclass(frozen=True)
 class Product:
     row_number: int
+    product_id: object
     query: str
 
 
@@ -16,11 +17,10 @@ class SearchLink:
 
 @dataclass(frozen=True)
 class PriceResult:
-    input_row: int
+    product_id: object
     query: str
-    found_name: str
     price: str
-    source_url: str
+    source_urls: tuple[str, ...]
     source_domain: str
     status: str
     error: str = ""

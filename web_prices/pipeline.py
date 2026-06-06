@@ -37,7 +37,9 @@ def run_pipeline(
         if not links:
             continue
 
-        product_has_price = False
+        prices: list[str] = []
+        source_urls: list[str] = []
+        source_domains: list[str] = []
         for link in links:
             domain = link.domain or get_domain(link.url)
             allowed = whitelist.is_allowed(link)
@@ -62,22 +64,28 @@ def run_pipeline(
                     allowed=allowed,
                 )
             )
-            results.append(
-                PriceResult(
-                    input_row=product.row_number,
-                    query=product.query,
-                    found_name=extracted.name,
-                    price=extracted.price,
-                    source_url=link.url,
-                    source_domain=domain,
-                    status="ok",
-                )
-            )
-            product_has_price = True
+            prices.append(extracted.price)
+            source_urls.append(link.url)
+            source_domains.append(domain)
 
-        if not product_has_price:
+        if not prices:
             continue
+
+        results.append(
+            PriceResult(
+                product_id=product.product_id,
+                query=product.query,
+                price=_join_values(prices),
+                source_urls=tuple(source_urls),
+                source_domain=_join_values(source_domains),
+                status="ok",
+            )
+        )
 
     write_results(input_path=input_path, output_path=output_path, results=results)
     write_sources(sources_path, source_records)
     return results, source_records
+
+
+def _join_values(values: list[str]) -> str:
+    return "—".join(value for value in values if value)
