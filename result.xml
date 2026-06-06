@@ -1,0 +1,486 @@
+<?xml version="1.0" encoding="utf-8"?>
+<yandexsearch version="1.0">
+<request>
+<query>кофемашина</query>
+<page>0</page>
+<sortby order="descending" priority="no">rlv</sortby>
+<maxpassages>5</maxpassages>
+<groupings>
+<groupby attr="d" mode="deep" groups-on-page="20" docs-in-group="1" curcateg="-1"/>
+</groupings>
+</request>
+<response date="20260603T190456">
+<reqid>1780513496509064-14982566542755032583-balancer-l7leveler-kubr-yp-vla-58-BAL</reqid>
+<found priority="phrase">22217056</found>
+<found priority="strict">22217056</found>
+<found priority="all">22217056</found>
+<found-human>Нашлось 22 млн ответов</found-human>
+<is-local>yes</is-local>
+<results>
+<grouping attr="d" mode="deep" groups-on-page="20" docs-in-group="1" curcateg="-1">
+<page first="1" last="20">0</page>
+<group>
+<categ attr="d" name="dns-shop.ru"/>
+<doccount>1863</doccount>
+<relevance priority="all"/>
+<doc id="Z655F61062BCF1A3D">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780494592&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.dns-shop.ru/catalog/17a8c93a16404e77/kofemasiny-avtomaticeskie/&amp;l10n=ru&amp;mime=html&amp;sign=bb080234e01ce5a83ae76ac773eecfc9&amp;keyno=0</saved-copy-url>
+<url>https://www.dns-shop.ru/catalog/17a8c93a16404e77/kofemasiny-avtomaticeskie/</url>
+<domain>www.dns-shop.ru</domain>
+<title><hlword>Кофемашины</hlword> автоматические купить в интернет-магазине DNS....</title>
+<modtime>20170726T002319</modtime>
+<size>2918</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage>Купить <hlword>Кофемашины</hlword> автоматические по самым выгодным ценам в интернет-магазине DNS. Широкий выбор товаров и акций. В каталоге можно ознакомиться с ценами, отзывами, фотографиями и подробными характеристиками товаров, а также подобрать <hlword>Кофемашины</hlword> автоматические по параметрам.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="ozon.ru"/>
+<doccount>3636</doccount>
+<relevance priority="all"/>
+<doc id="Z2F3E06A1F91EDCB2">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780425728&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.ozon.ru/category/avtomaticheskie-kofemashiny/&amp;l10n=ru&amp;mime=html&amp;sign=234b84a38fca233833f5f311ac7d582b&amp;keyno=0</saved-copy-url>
+<url>https://www.ozon.ru/category/avtomaticheskie-kofemashiny/</url>
+<domain>www.ozon.ru</domain>
+<title>Автоматические <hlword>кофемашины</hlword> купить на OZON по низкой цене</title>
+<modtime>20220707T171256</modtime>
+<size>2926</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage>Автоматические <hlword>кофемашины</hlword> – покупайте на OZON по выгодным ценам! Быстрая и бесплатная доставка. Оригинальные товары, гарантия, бонусы, рассрочка и кэшбэк. Распродажи, скидки и акции. Огромный ассортимент. Реальные отзывы покупателей.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="wildberries.ru"/>
+<doccount>3384</doccount>
+<relevance priority="all"/>
+<doc id="Z14454620D193FFAD">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780457856&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.wildberries.ru/catalog/elektronika/tehnika-dlya-kuhni/kofemashiny&amp;l10n=ru&amp;mime=html&amp;sign=d47409d3850796d8fe1c9b5f912f81b2&amp;keyno=0</saved-copy-url>
+<url>https://www.wildberries.ru/catalog/elektronika/tehnika-dlya-kuhni/kofemashiny</url>
+<domain>www.wildberries.ru</domain>
+<title>Купить <hlword>кофемашины</hlword> в интернет магазине WildBerries.ru</title>
+<headline>Большой выбор <hlword>кофемашин</hlword> в интернет-магазине WildBerries.ru. Бесплатная доставка и постоянные скидки!</headline>
+<modtime>20160530T132413</modtime>
+<size>18231</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="mvideo.ru"/>
+<doccount>918</doccount>
+<relevance priority="all"/>
+<doc id="ZF93CBCFC4CDBBF4E">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780237824&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.mvideo.ru/prigotovlenie-kofe-29/kofemashiny-155&amp;l10n=ru&amp;mime=html&amp;sign=3233ea28e10d64aba0b5814828258a0a&amp;keyno=0</saved-copy-url>
+<url>https://www.mvideo.ru/prigotovlenie-kofe-29/kofemashiny-155</url>
+<domain>www.mvideo.ru</domain>
+<title><hlword>Кофемашины</hlword> — купить <hlword>кофемашину</hlword> для дома...</title>
+<headline>Купить <hlword>кофемашину</hlword> на сайте mvideo.ru или в розничной сети магазинов М.Видео. Широкий ассортимент, реальные отзывы с фото, рассрочка, бонусы. Заказать <hlword>кофемашину</hlword> с доставкой или самовывозом из постаматов 5Post и Почты России можно по телефону  8(800)600-777-5.</headline>
+<modtime>20131008T161717</modtime>
+<size>12918</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="refro.ru"/>
+<doccount>4</doccount>
+<relevance priority="all"/>
+<doc id="ZB23BE702164B482C">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780221184&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.refro.ru/category/kofemashiny/&amp;l10n=ru&amp;mime=html&amp;sign=2cb7c21aa37507cb63668788f72131f8&amp;keyno=0</saved-copy-url>
+<url>https://www.refro.ru/category/kofemashiny/</url>
+<domain>www.refro.ru</domain>
+<title>Профессиональные <hlword>кофемашины</hlword> для бизнеса купить в Москве...</title>
+<headline>Профессиональные <hlword>кофемашины</hlword> для кафе и ресторана купить в Москве: Гарантия производителя на оборудование  Кофеварка профессиональная для бара, кофеен и бизнеса у официального дилера  Продажа и доставка промышленного оборудования по России.</headline>
+<modtime>20130731T033835</modtime>
+<size>13105</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="vseinstrumenti.ru"/>
+<doccount>225</doccount>
+<relevance priority="all"/>
+<doc id="ZDC893F0295706604">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780192384&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.vseinstrumenti.ru/tag-page/avtomaticheskie-kofemashiny-avtomaticheskie-s-displeem-523166/&amp;l10n=ru&amp;mime=html&amp;sign=5021aa58a2446b139ba071bcba75a5ee&amp;keyno=0</saved-copy-url>
+<url>https://www.vseinstrumenti.ru/tag-page/avtomaticheskie-kofemashiny-avtomaticheskie-s-displeem-523166/</url>
+<domain>www.vseinstrumenti.ru</domain>
+<title>Автоматические <hlword>кофемашины</hlword> автоматические с дисплеем купить...</title>
+<modtime>20230801T154239</modtime>
+<size>3100</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage>Купить Автоматические <hlword>кофемашины</hlword> автоматические с дисплеем - свыше 109 оригинальных товаров по цене от 26231 рублей с быстрой и бесплатной доставкой в 1200+ магазинов и гарантией по всей России: отзывы, отсрочка для юрлиц, выбор по параметрам, производители, фото, статьи и технические характеристики.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="citilink.ru"/>
+<doccount>405</doccount>
+<relevance priority="all"/>
+<doc id="ZD6C4702980E9EB79">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780494976&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.citilink.ru/catalog/kofemashiny--avtomaticheskie-k/&amp;l10n=ru&amp;mime=html&amp;sign=d1c1576db100f00286dc86a73c2681fd&amp;keyno=0</saved-copy-url>
+<url>https://www.citilink.ru/catalog/kofemashiny--avtomaticheskie-k/</url>
+<domain>www.citilink.ru</domain>
+<title>Автоматические <hlword>кофемашины</hlword> - цены, купить недорого...</title>
+<modtime>20211110T083147</modtime>
+<size>3790</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage><hlword>Кофемашина</hlword> автоматическая GARLYN L700, серебристый. Быстрый просмотр. 4.9. 34. <hlword>Кофемашина</hlword> автоматическая GARLYN L700, серебристый. 27 930₽. Привезём. в 3096 пунктов. (от 7 дней). <hlword>Кофемашина</hlword> автоматическая DeLonghi Magnifica Plus ECAM320.61.G, серый.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="technopark.ru"/>
+<doccount>171</doccount>
+<relevance priority="all"/>
+<doc id="ZC515F66069ABC625">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1779994112&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//vladimir.technopark.ru/kofemashiny/&amp;l10n=ru&amp;mime=html&amp;sign=4f745e8ba6cd8e6cb43bcc5555059ca9&amp;keyno=0</saved-copy-url>
+<url>https://vladimir.technopark.ru/kofemashiny/</url>
+<domain>vladimir.technopark.ru</domain>
+<title>Автоматические <hlword>кофемашины</hlword> купить в <hlword>Владимире</hlword> - цены...</title>
+<modtime>20141007T141609</modtime>
+<size>7995</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage>Купить автоматические <hlword>кофемашины</hlword> с доставкой по РФ от 0 руб: оригинальная техника с расширенной гарантией по актуальным ценам, удобное расположение магазинов. Большой выбор автоматических <hlword>кофемашин</hlword> по характеристикам и отзывам в интернет-магазине Технопарк.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="onlinetrade.ru"/>
+<doccount>36</doccount>
+<relevance priority="all"/>
+<doc id="ZB3BAA17BAA5C7841">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780196736&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.onlinetrade.ru/catalogue/kofemashiny-c1127/&amp;l10n=ru&amp;mime=html&amp;sign=4325bd56c68351caea441d55cb1d6940&amp;keyno=0</saved-copy-url>
+<url>https://www.onlinetrade.ru/catalogue/kofemashiny-c1127/</url>
+<domain>www.onlinetrade.ru</domain>
+<title><hlword>Кофемашины</hlword> — купить по низкой цене в интернет-магазине...</title>
+<modtime>20151202T171617</modtime>
+<size>2350</size>
+<charset>windows-1251</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage>В каталоге <hlword>Кофемашины</hlword> представлены цены, отзывы, описания и фотографии товаров.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="eldorado.ru"/>
+<doccount>405</doccount>
+<relevance priority="all"/>
+<doc id="Z151F2C957FC13041">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780242176&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.eldorado.ru/c/kofemashiny/&amp;l10n=ru&amp;mime=html&amp;sign=6fa1e9f49994f5c76a5a8c0d3e90432f&amp;keyno=0</saved-copy-url>
+<url>https://www.eldorado.ru/c/kofemashiny/</url>
+<domain>www.eldorado.ru</domain>
+<title><hlword>Кофемашины</hlword> – купить <hlword>кофемашину</hlword> по низкой цене...</title>
+<modtime>20170316T030000</modtime>
+<size>6424</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage>Большой ассортимент <hlword>кофемашин</hlword> в наличии, каталог с ценами, оффициальная гарантия от производителя.</passage>
+<passage>Купить <hlword>кофемашины</hlword> в кредит или рассрочку можно самовывозом из магазина или оформив доставку на дом по телефону 8(800)-250-25-25.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="delonghi.ru"/>
+<doccount>441</doccount>
+<relevance priority="all"/>
+<doc id="Z3620B28BDA2324FD">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780472832&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//delonghi.ru/&amp;l10n=ru&amp;mime=html&amp;sign=a3684ad08bd5d90a8050cfd4390b567e&amp;keyno=0</saved-copy-url>
+<url>https://delonghi.ru/</url>
+<domain>delonghi.ru</domain>
+<title>Delonghi - официальный сайт производителя</title>
+<modtime>20070810T040000</modtime>
+<size>1478</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage><hlword>Кофемашина</hlword> DeLonghi ECAM650.85.MS. 99 990 ₽. Скидка на товар. Промо комплект в комплекте. Rivelia. <hlword>Кофемашина</hlword> DeLonghi EXAM440.55.B. 64 990 ₽.</passage>
+<passage>Eletta Explore. <hlword>Кофемашина</hlword> DeLonghi ECAM450.65.G.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="hausdorf.ru"/>
+<doccount>3</doccount>
+<relevance priority="all"/>
+<doc id="Z9F540CBE81B8B71F">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780233984&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.hausdorf.ru/catalog/kofemashiny/&amp;l10n=ru&amp;mime=html&amp;sign=dac64ae0d65933462a4075447482c043&amp;keyno=0</saved-copy-url>
+<url>https://www.hausdorf.ru/catalog/kofemashiny/</url>
+<domain>www.hausdorf.ru</domain>
+<title><hlword>Кофемашины</hlword> премиум класса - цены официального дилера...</title>
+<headline>Вы можете подобрать подходящую вам модель из наличия на сайте: в разделе &quot;<hlword>Кофемашины</hlword>&quot; в фильтре поставьте галочку &quot;В наличии&quot;, затем выберите свойство &quot;Возможность встраивания&quot; и примените фильтр.</headline>
+<modtime>20120304T014945</modtime>
+<size>15125</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="aliexpress.ru"/>
+<doccount>234</doccount>
+<relevance priority="all"/>
+<doc id="Z4E598C61B260FC74">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780198400&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//aliexpress.ru/popular/%25D0%25BA%25D0%25BE%25D1%2584%25D0%25B5%25D0%25BC%25D0%25B0%25D1%2588%25D0%25B8%25D0%25BD%25D0%25B0&amp;l10n=ru&amp;mime=html&amp;sign=988b4bfdcac4b455e676cd2dcda4cabb&amp;keyno=0</saved-copy-url>
+<url>https://aliexpress.ru/popular/%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0</url>
+<domain>aliexpress.ru</domain>
+<title><hlword>Кофемашина</hlword> - купить недорого | AliExpress</title>
+<headline><hlword>Кофемашина</hlword> - покупайте по доступной цене на AliExpress. Скидки, распродажи, купоны. Большой выбор. Отзывы с фото. Мы ускорили доставку! <hlword>Кофемашина</hlword> - в наличии на сайте и в приложении AliExpress. <hlword>Кофемашина</hlword> 4 в 1 из нержавеющей стали 1000 Вт.</headline>
+<modtime>20130909T190400</modtime>
+<size>1595</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="shop-polaris.ru"/>
+<doccount>50</doccount>
+<relevance priority="all"/>
+<doc id="ZF36C37BF7B8965FA">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780231168&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//shop-polaris.ru/kofemashiny/&amp;l10n=ru&amp;mime=html&amp;sign=bf4115c7861094e0c1836ae3aafe8798&amp;keyno=0</saved-copy-url>
+<url>https://shop-polaris.ru/kofemashiny/</url>
+<domain>shop-polaris.ru</domain>
+<title>Купить автоматическую <hlword>кофемашину</hlword> недорого: цена на...</title>
+<headline>Автоматические <hlword>кофемашины</hlword> в интернет-магазине Polaris: бесплатная доставка по Москве и России, выгодная рассрочка, +1 год гарантии в подарок.</headline>
+<modtime>20211019T042131</modtime>
+<size>6394</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="coffee-mashiny.ru"/>
+<doccount>2</doccount>
+<relevance priority="all"/>
+<doc id="ZF6CBA8FC544E6AC2">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780207488&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//coffee-mashiny.ru/&amp;l10n=ru&amp;mime=html&amp;sign=dcee3fab40aab9b4aa4e458157a5285f&amp;keyno=0</saved-copy-url>
+<url>https://coffee-mashiny.ru/</url>
+<domain>coffee-mashiny.ru</domain>
+<title>Интернет-магазин <hlword>кофемашин</hlword> по выгодным... | Coffee-Mashiny.ru</title>
+<modtime>20100529T030000</modtime>
+<size>2595</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage>?В таких <hlword>кофемашинах</hlword> система позволяет запрограммировать объем проливаемой воды под отдельные кнопки, что очень полезно при приготовлении разных напитков непрофессиональными бариста или официантами.</passage>
+<passage><hlword>Кофемашина</hlword> Nuova Simonelli Appia Life 2 GR S (Высокие группы).</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="komus.ru"/>
+<doccount>16</doccount>
+<relevance priority="all"/>
+<doc id="Z0C752116608C2C2C">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780406400&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//www.komus.ru/katalog/tekhnika/bytovaya-tekhnika/kofemashiny-kofevarki-i-kofemolki/avtomaticheskie-kofemashiny/kofemashiny-dlya-doma-i-ofisa/c/27270/&amp;l10n=ru&amp;mime=html&amp;sign=dd6fb59fe10c593ac4b74ac4f70fe9ae&amp;keyno=0</saved-copy-url>
+<url>https://www.komus.ru/katalog/tekhnika/bytovaya-tekhnika/kofemashiny-kofevarki-i-kofemolki/avtomaticheskie-kofemashiny/kofemashiny-dlya-doma-i-ofisa/c/27270/</url>
+<domain>www.komus.ru</domain>
+<title><hlword>Кофемашины</hlword> для дома и офиса – купить по выгодной цене...</title>
+<modtime>20160925T181130</modtime>
+<size>5480</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage><hlword>Кофемашины</hlword> для дома и офиса по цене от 9 590р. Бесплатная доставка и подъем!</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="market.yandex.ru"/>
+<doccount>9</doccount>
+<relevance priority="all"/>
+<doc id="Z0FAB9DE6210750E8">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780165120&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//market.yandex.ru/category/avtomaticheskiye-kofemashiny-dlya-doma&amp;l10n=ru&amp;mime=html&amp;sign=fee739e3b713f275d4532528c858d873&amp;keyno=0</saved-copy-url>
+<url>https://market.yandex.ru/category/avtomaticheskiye-kofemashiny-dlya-doma</url>
+<domain>market.yandex.ru</domain>
+<title>Автоматические <hlword>кофемашины</hlword> для дома - купить по низкой цене...</title>
+<headline>Автоматические <hlword>кофемашины</hlword> для дома — купить на Яндекс Маркете по выгодным ценам. Более 2894 товара в каталоге с реальными отзывами покупателей. Быстрая доставка по клику. Оплата в рассрочку или по частям.</headline>
+<modtime>20201021T145416</modtime>
+<size>8851</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="krups.ru"/>
+<doccount>13</doccount>
+<relevance priority="all"/>
+<doc id="Z1173ED7BC440C3F9">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780231168&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//krups.ru/collection/avtomaticheskie-kofemashiny&amp;l10n=ru&amp;mime=html&amp;sign=65d75d1d10fec8d4f3a514be7f683525&amp;keyno=0</saved-copy-url>
+<url>https://krups.ru/collection/avtomaticheskie-kofemashiny</url>
+<domain>krups.ru</domain>
+<title>Автоматические <hlword>кофемашины</hlword> Krups (Крупс) - купить...</title>
+<modtime>20160326T082250</modtime>
+<size>2425</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage>Эти <hlword>кофемашины</hlword> сочетают в себе передовые технологии и изысканный дизайн, чтобы радовать вас ароматным кофе как в кофейне каждый день. С автоматом от Krups вы сможете наслаждаться вкуснейшим напитком буквально за несколько секунд!</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="chefpoint.ru"/>
+<doccount>1</doccount>
+<relevance priority="all"/>
+<doc id="Z3D5E71D3E3724077">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780238592&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//chefpoint.ru/catalog/kofemashiny/&amp;l10n=ru&amp;mime=html&amp;sign=5195b81ed32d2ad4f37d1946a3a56ddd&amp;keyno=0</saved-copy-url>
+<url>https://chefpoint.ru/catalog/kofemashiny/</url>
+<domain>chefpoint.ru</domain>
+<title><hlword>Кофемашины</hlword> Профессиональные | Купить <hlword>Кофемашину</hlword>...</title>
+<modtime>20140910T225428</modtime>
+<size>2904</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage><hlword>Кофемашина</hlword> Nuova Simonelli Appia Life 1Gr V (высокая группа).</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<group>
+<categ attr="d" name="nivona.ru"/>
+<doccount>11</doccount>
+<relevance priority="all"/>
+<doc id="ZA8B7574B741C9EF9">
+<relevance priority="all"/>
+<saved-copy-url>https://yandexwebcache.net/yandbtm?fmode=inject&amp;tm=1780513496&amp;tld=ru&amp;lang=ru&amp;la=1780230784&amp;text=%D0%BA%D0%BE%D1%84%D0%B5%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0&amp;url=https%3A//nivona.ru/&amp;l10n=ru&amp;mime=html&amp;sign=805b68bb7e0d1dffe1b7264c181e8a06&amp;keyno=0</saved-copy-url>
+<url>https://nivona.ru/</url>
+<domain>nivona.ru</domain>
+<title><hlword>Кофемашины</hlword> Nivona – Официальный сайт... | nivona.ru</title>
+<modtime>20070408T223824</modtime>
+<size>1716</size>
+<charset>utf-8</charset>
+<mime-type>text/html</mime-type>
+<passages>
+<passage><hlword>Кофемашина</hlword> Nivona CafeRomatica NICR 555.</passage>
+<passage>ZauberMittel ZMP MC05 — безопасное и совместимое с пищевыми продуктами средство, которое эффективно удаляет жировые и белковые отложения с автоматических <hlword>кофемашин</hlword> с функцией капучино, не нанося вреда машине и продлевая срок ее службы.</passage>
+</passages>
+<properties>
+<_PassagesType>0</_PassagesType>
+<lang>ru</lang>
+</properties>
+</doc>
+</group>
+<found priority="phrase">672</found>
+<found priority="strict">672</found>
+<found priority="all">672</found>
+<found-docs priority="phrase">18731358</found-docs>
+<found-docs priority="strict">18731358</found-docs>
+<found-docs priority="all">18731358</found-docs>
+<found-docs-human>нашёл 19 млн ответов</found-docs-human>
+</grouping>
+</results>
+</response>
+<resource-usage>
+<cpu-time-sum>7849601</cpu-time-sum>
+<cpu-time-max>19482</cpu-time-max>
+</resource-usage>
+</yandexsearch>

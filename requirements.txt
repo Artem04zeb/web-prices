@@ -1,0 +1,5 @@
+yandex-ai-studio-sdk
+python-dotenv
+openpyxl
+requests
+beautifulsoup4
