@@ -7,13 +7,20 @@ from openpyxl.styles import Font
 from .models import PriceResult, Product
 
 
-DEFAULT_PRODUCT_COLUMNS = ("товар", "product", "name", "название", "наименование")
-DEFAULT_ID_COLUMNS = ("id", "№", "#", "no", "number", "номер")
+DEFAULT_PRODUCT_COLUMNS = (
+    "\u0442\u043e\u0432\u0430\u0440",
+    "product",
+    "name",
+    "\u043d\u0430\u0437\u0432\u0430\u043d\u0438\u0435",
+    "\u043d\u0430\u0438\u043c\u0435\u043d\u043e\u0432\u0430\u043d\u0438\u0435",
+)
+DEFAULT_TYPE_COLUMNS = ("\u0442\u0438\u043f", "type")
+DEFAULT_ID_COLUMNS = ("id", "\u2116", "#", "no", "number", "\u043d\u043e\u043c\u0435\u0440")
 RESULT_SHEET_NAME = "prices_results"
 
 
 def read_products(path: str | Path, product_column: str | None = None) -> list[Product]:
-    workbook = load_workbook(path, read_only=True, data_only=True)
+    workbook = load_workbook(path, read_only=False, data_only=True)
     sheet = workbook.active
 
     if sheet.max_row < 1:
@@ -25,6 +32,7 @@ def read_products(path: str | Path, product_column: str | None = None) -> list[P
 
     header_values = [cell.value for cell in first_row]
     column_index = _detect_product_column(header_values, product_column)
+    type_column_index = _detect_type_column(header_values)
     id_column_index = _detect_id_column(header_values)
     has_header = column_index is not None
 
@@ -41,8 +49,17 @@ def read_products(path: str | Path, product_column: str | None = None) -> list[P
         value = cell.value if cell else None
         if value is None:
             continue
+        if not _has_white_background(cell):
+            continue
 
-        query = str(value).strip()
+        product_text = str(value).strip()
+        type_text = ""
+        if type_column_index:
+            type_cell = row[type_column_index - 1] if len(row) >= type_column_index else None
+            type_value = type_cell.value if type_cell else None
+            type_text = str(type_value).strip() if type_value not in (None, "") else ""
+
+        query = _join_query_parts(product_text, type_text)
         if query:
             product_id = cell.row
             if id_column_index:
@@ -75,7 +92,7 @@ def write_results(
 
     sheet = workbook.create_sheet(RESULT_SHEET_NAME)
     max_source_urls = max((len(item.source_urls) for item in results), default=0)
-    source_headers = [f"souce_url_{index}" for index in range(1, max_source_urls + 1)]
+    source_headers = [f"source_url_{index}" for index in range(1, max_source_urls + 1)]
 
     sheet.append(
         [
@@ -112,9 +129,21 @@ def _detect_product_column(header_values: list[object], requested: str | None) -
         for index, header in enumerate(normalized_headers, start=1):
             if header == requested_normalized:
                 return index
-        raise ValueError(f"Колонка с товарами не найдена: {requested}")
+        raise ValueError(f"Product column not found: {requested}")
 
     for expected in DEFAULT_PRODUCT_COLUMNS:
+        expected_normalized = _normalize(expected)
+        for index, header in enumerate(normalized_headers, start=1):
+            if header == expected_normalized:
+                return index
+
+    return None
+
+
+def _detect_type_column(header_values: list[object]) -> int | None:
+    normalized_headers = [_normalize(value) for value in header_values]
+
+    for expected in DEFAULT_TYPE_COLUMNS:
         expected_normalized = _normalize(expected)
         for index, header in enumerate(normalized_headers, start=1):
             if header == expected_normalized:
@@ -133,6 +162,35 @@ def _detect_id_column(header_values: list[object]) -> int | None:
                 return index
 
     return None
+
+
+def _join_query_parts(*parts: str) -> str:
+    return " ".join(part for part in parts if part)
+
+
+def _has_white_background(cell: object) -> bool:
+    fill = getattr(cell, "fill", None)
+    if fill is None or fill.fill_type in (None, "none"):
+        return True
+
+    color = fill.fgColor or fill.start_color
+    return _is_white_color(color)
+
+
+def _is_white_color(color: object) -> bool:
+    color_type = getattr(color, "type", None)
+
+    if color_type == "rgb":
+        rgb = str(getattr(color, "rgb", "") or "").upper()
+        return rgb.endswith("FFFFFF")
+
+    if color_type == "indexed":
+        return getattr(color, "indexed", None) == 9
+
+    if color_type == "theme":
+        return getattr(color, "theme", None) == 0
+
+    return False
 
 
 def _normalize(value: object) -> str:
