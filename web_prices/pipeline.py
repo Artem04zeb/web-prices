@@ -1,5 +1,8 @@
 from pathlib import Path
+from datetime import datetime
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from time import monotonic
+from urllib.parse import urlparse
 
 from .config import Settings
 from .excel_io import read_products, write_results
@@ -7,7 +10,9 @@ from .models import PriceResult, SourceRecord
 from .page_extractor import PageExtractor
 from .search_client import YandexSearchClient
 from .sources import write_sources
-from .whitelist import Whitelist, get_domain
+
+
+_DEFAULT_PROGRESS_LOG_PATH = object()
 
 
 def run_pipeline(
@@ -18,9 +23,12 @@ def run_pipeline(
     product_column: str | None = None,
     max_links: int = 10,
     verbose: bool = True,
+    progress_log_path: str | Path | None | object = _DEFAULT_PROGRESS_LOG_PATH,
 ) -> tuple[list[PriceResult], list[SourceRecord]]:
     started_at = monotonic()
     load_started_at = monotonic()
+    progress_log_path = _resolve_progress_log_path(progress_log_path)
+    _reset_progress_log(progress_log_path)
     products = read_products(input_path, product_column=product_column)
     total_products = len(products)
     _log(
@@ -34,121 +42,41 @@ def run_pipeline(
         auth=settings.yandex_auth,
     )
     extractor = PageExtractor()
-    whitelist = Whitelist()
 
     results: list[PriceResult] = []
     source_records: list[SourceRecord] = []
 
-    for product_index, product in enumerate(products, start=1):
-        product_started_at = monotonic()
-        _log(
-            verbose,
-            started_at,
-            f"Product {product_index}/{total_products}: id={product.product_id}, query={product.query!r}",
-        )
-
+    for product in products:
         try:
-            _log(verbose, started_at, f"Product {product_index}/{total_products}: searching Yandex")
-            search_started_at = monotonic()
             links = search_client.search(product.query, limit=max_links)
-        except Exception as exc:
-            _log(
-                verbose,
-                started_at,
-                (
-                    f"Product {product_index}/{total_products}: search error: {exc}; "
-                    f"duration={_format_duration(monotonic() - search_started_at)}"
-                ),
-            )
+        except Exception:
+            _log_position_progress(verbose, product.product_id, started_at, progress_log_path)
             continue
 
         if not links:
-            _log(
-                verbose,
-                started_at,
-                (
-                    f"Product {product_index}/{total_products}: no search links; "
-                    f"duration={_format_duration(monotonic() - search_started_at)}"
-                ),
-            )
+            _log_position_progress(verbose, product.product_id, started_at, progress_log_path)
             continue
-
-        _log(
-            verbose,
-            started_at,
-            (
-                f"Product {product_index}/{total_products}: received links: {len(links)}; "
-                f"duration={_format_duration(monotonic() - search_started_at)}"
-            ),
-        )
 
         prices: list[str] = []
         source_urls: list[str] = []
         source_domains: list[str] = []
 
-        for link_index, link in enumerate(links, start=1):
+        for link in links:
             domain = link.domain or get_domain(link.url)
-            _log(
-                verbose,
-                started_at,
-                f"Product {product_index}/{total_products}, site {link_index}/{len(links)}: {domain}",
-            )
-
-            allowed = whitelist.is_allowed(link)
-            if not allowed:
-                _log(
-                    verbose,
-                    started_at,
-                    (
-                        f"Product {product_index}/{total_products}, "
-                        f"site {link_index}/{len(links)}: skipped by whitelist"
-                    ),
-                )
-                continue
 
             try:
-                site_started_at = monotonic()
                 extracted = extractor.extract(link.url)
-            except Exception as exc:
-                _log(
-                    verbose,
-                    started_at,
-                    (
-                        f"Product {product_index}/{total_products}, "
-                        f"site {link_index}/{len(links)}: open/parse error: {exc}; "
-                        f"duration={_format_duration(monotonic() - site_started_at)}"
-                    ),
-                )
+            except Exception:
                 continue
 
             if not extracted.price:
-                _log(
-                    verbose,
-                    started_at,
-                    (
-                        f"Product {product_index}/{total_products}, "
-                        f"site {link_index}/{len(links)}: price not found; "
-                        f"duration={_format_duration(monotonic() - site_started_at)}"
-                    ),
-                )
                 continue
-
-            _log(
-                verbose,
-                started_at,
-                (
-                    f"Product {product_index}/{total_products}, "
-                    f"site {link_index}/{len(links)}: price found: {extracted.price}; "
-                    f"duration={_format_duration(monotonic() - site_started_at)}"
-                ),
-            )
             source_records.append(
                 SourceRecord(
                     query=product.query,
                     domain=domain,
                     url=link.url,
                     search_title=link.title,
-                    allowed=allowed,
                 )
             )
             prices.append(extracted.price)
@@ -156,34 +84,20 @@ def run_pipeline(
             source_domains.append(domain)
 
         if not prices:
-            _log(
-                verbose,
-                started_at,
-                (
-                    f"Product {product_index}/{total_products}: no prices found; "
-                    f"duration={_format_duration(monotonic() - product_started_at)}"
-                ),
-            )
+            _log_position_progress(verbose, product.product_id, started_at, progress_log_path)
             continue
 
         results.append(
             PriceResult(
                 product_id=product.product_id,
                 query=product.query,
-                price=_join_values(prices),
+                price=_average_price(prices),
                 source_urls=tuple(source_urls),
                 source_domain=_join_values(source_domains),
                 status="ok",
             )
         )
-        _log(
-            verbose,
-            started_at,
-            (
-                f"Product {product_index}/{total_products}: saved prices: {len(prices)}; "
-                f"duration={_format_duration(monotonic() - product_started_at)}"
-            ),
-        )
+        _log_position_progress(verbose, product.product_id, started_at, progress_log_path)
 
     _log(verbose, started_at, f"Writing Excel: {output_path}")
     write_started_at = monotonic()
@@ -219,10 +133,76 @@ def _join_values(values: list[str]) -> str:
     return " | ".join(value for value in values if value)
 
 
+def get_domain(url: str) -> str:
+    host = urlparse(url).netloc.casefold()
+    return host[4:] if host.startswith("www.") else host
+
+
+def _average_price(values: list[str]) -> str:
+    prices = [_parse_price(value) for value in values]
+    prices = [price for price in prices if price is not None]
+    if not prices:
+        return ""
+
+    average = sum(prices, Decimal("0")) / len(prices)
+    average = average.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return _format_price(average)
+
+
+def _parse_price(value: str) -> Decimal | None:
+    normalized = value.replace("\u00a0", " ").replace(" ", "").replace(",", ".")
+    try:
+        return Decimal(normalized)
+    except InvalidOperation:
+        return None
+
+
+def _format_price(value: Decimal) -> str:
+    formatted = f"{value:.2f}".rstrip("0").rstrip(".")
+    return formatted.replace(".", ",")
+
+
 def _log(enabled: bool, started_at: float, message: str) -> None:
     if not enabled:
         return
-    print(f"[{_format_elapsed(monotonic() - started_at)}] {message}", flush=True)
+    print(f"{_format_elapsed(monotonic() - started_at)} {message}", flush=True)
+
+
+def _log_position_progress(
+    enabled: bool,
+    product_id: object,
+    started_at: float,
+    log_path: str | Path | None,
+) -> None:
+    message = _format_position_progress(product_id, monotonic() - started_at)
+    if enabled:
+        print(message, flush=True)
+    _write_progress_log(log_path, message)
+
+
+def _format_position_progress(product_id: object, seconds: float) -> str:
+    return f'["{product_id}" - "{_format_elapsed(seconds)}"]'
+
+
+def _resolve_progress_log_path(path: str | Path | None | object) -> str | Path | None:
+    if path is _DEFAULT_PROGRESS_LOG_PATH:
+        return Path(f"{datetime.now():%Y-%m-%d_%H-%M-%S}.log")
+    return path
+
+
+def _reset_progress_log(path: str | Path | None) -> None:
+    if path is None:
+        return
+    progress_path = Path(path)
+    progress_path.parent.mkdir(parents=True, exist_ok=True)
+    progress_path.write_text("", encoding="utf-8")
+
+
+def _write_progress_log(path: str | Path | None, message: str) -> None:
+    if path is None:
+        return
+    with Path(path).open("a", encoding="utf-8") as file:
+        file.write(f"{message}\n")
 
 
 def _format_elapsed(seconds: float) -> str:

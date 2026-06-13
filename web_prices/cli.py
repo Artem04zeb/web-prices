@@ -33,8 +33,18 @@ def main() -> None:
         help="Максимум ссылок Yandex Search API на один товар.",
     )
 
+    parser.add_argument(
+        "--progress-log",
+        default=None,
+        help="Progress log file. By default, uses a date-time filename.",
+    )
+
     args = parser.parse_args()
     settings = load_settings()
+
+    pipeline_kwargs = {}
+    if args.progress_log is not None:
+        pipeline_kwargs["progress_log_path"] = Path(args.progress_log)
 
     results, sources = run_pipeline(
         input_path=Path(args.input),
@@ -43,6 +53,7 @@ def main() -> None:
         settings=settings,
         product_column=args.product_column,
         max_links=args.max_links,
+        **pipeline_kwargs,
     )
 
     ok_count = sum(1 for item in results if item.status == "ok")

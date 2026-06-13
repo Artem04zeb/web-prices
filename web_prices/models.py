@@ -32,4 +32,3 @@ class SourceRecord:
     domain: str
     url: str
     search_title: str
-    allowed: bool

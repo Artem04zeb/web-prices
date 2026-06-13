@@ -9,7 +9,7 @@ def write_sources(path: str | Path, records: Iterable[SourceRecord]) -> None:
     with Path(path).open("w", encoding="utf-8-sig", newline="") as file:
         writer = csv.DictWriter(
             file,
-            fieldnames=["query", "domain", "url", "search_title", "allowed"],
+            fieldnames=["query", "domain", "url", "search_title"],
         )
         writer.writeheader()
         for record in records:
@@ -19,6 +19,5 @@ def write_sources(path: str | Path, records: Iterable[SourceRecord]) -> None:
                     "domain": record.domain,
                     "url": record.url,
                     "search_title": record.search_title,
-                    "allowed": record.allowed,
                 }
             )
